@@ -138,19 +138,19 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbrpt-lgbr/playli
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="SICAltaDefinicao.pt" tvg-logo="https://github.com/thomraider12/icones_tv/raw/refs/heads/main/sicaltadefinicao.png",SIC Alta Definição
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="SICReplay.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/SICReplay.png",SIC Replay
-https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="tvificcao" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tvificcao.png",TVI Ficção
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tvificcao.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="documentaries-rakuten-tv" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rakutendocumentarios.png",Rakuten Documentaries
-https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6222/master.m3u8
+https://documentaries-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6222-playout/master.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="top-movies-rakuten-tv" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rakutentopmovies.png",Rakuten Top Movies
-https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6741/master.m3u8
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8
 
 #EXTINF:-1 group-title="Entretenimento" tvg-id="USBC3900018K6" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/mtmn.png",MyTime Movie Network (BR)
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
@@ -162,7 +162,7 @@ https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Infantil" tvg-id="family-rakuten-tv" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rakutenfamilia.png",Rakuten Family
-https://48faa1daf24549fab34594bc5bdd99f2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6213/master.m3u8
+https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8
 
 #EXTINF:-1 group-title="Religiosos" tvg-id="KuriakosTV.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/kuriakostv.png",Kuriakos TV
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
@@ -216,10 +216,10 @@ https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u
 https://stream-icy.bauermedia.pt/comercial.aac
 
 #EXTINF:-1 group-title="Rádios" radio="true" tvg-id="RFM.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rfm.png",RFM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC
 
 #EXTINF:-1 group-title="Rádios" radio="true" tvg-id="Observador.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/observador.png",Observador
-https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac?dist=web-popup&devicename=aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac
 
 #EXTINF:-1 group-title="Rádios" radio="true" tvg-id="TSF.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/tsf.png",TSF
 http://tsfdirecto.tsf.pt/tsfdirecto.mp3
@@ -243,7 +243,7 @@ https://servidor23.brlogic.com:7110/live
 https://centova.radio.com.pt/proxy/524?mp=/stream
 
 #EXTINF:-1 group-title="Rádios" radio="true" tvg-id="MegaHits.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/megahits.png",MegaHits
-https://25243.live.streamtheworld.com/MEGA_HITS_SC
+https://25243.live.streamtheworld.com/MEGA_HITSAAC_SC
 
 #EXTINF:-1 group-title="Rádios" radio="true" tvg-id="NovaEra.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/novaera.png",Nova Era
 http://centova.radios.pt:9478/stream/1/
