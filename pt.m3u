@@ -116,8 +116,11 @@ https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/tviint.m3u8
 #EXTINF:-1 group-title="Desporto" tvg-id="Canal11.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/canal11internacional.png",Canal 11 Internacional
 https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
 
-#EXTINF:-1 group-title="Desporto" tvg-id="SportTVPlus.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/sporttvplus.png",SportTV+
-http://50.7.120.34:8080/SPORT_TV_MAIS/index.m3u8
+#EXTINF:-1 group-title="Desporto" tvg-id="Eurosport1.fr" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/eurosport1.png",Eurosport 1
+http://185.228.163.146:8000/play/a03z/index.m3u8
+
+#EXTINF:-1 group-title="Desporto" tvg-id="Eurosport2.fr" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/eurosport2.png",Eurosport 2
+http://185.228.163.146:8000/play/a048/index.m3u8
 
 #EXTINF:-1 tvg-id="RTPDesporto1.pt" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/rtpdesporto1.png",RTP Desporto 1
 https://streaming-live.rtp.pt/liverepeater/smil:desporto1HD.smil/playlist.m3u8
